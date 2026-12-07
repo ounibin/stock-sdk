@@ -2,6 +2,9 @@ lib/strategy/data/**
 !lib/strategy/data/.gitkeep
 lib/strategy/ResData/**
 !lib/strategy/ResData/.gitkeep
+lib/sina/data/**
+!lib/sina/data/.gitkeep
+
 node_modules
 package-lock.json
 yarn.lock
