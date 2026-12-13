@@ -26,6 +26,9 @@ importers:
       openai:
         specifier: ^7.72.0
         version: 7.72.0(undici@7.30.0)
+      stock-sdk:
+        specifier: ^2.5.0
+        version: 2.5.0
     devDependencies:
       jest:
         specifier: ^30.2.0
@@ -1454,6 +1457,11 @@ packages:
   stack-utils@2.0.6:
     resolution: {integrity: sha512-XlkWvfIm6RmsWtNJx+uqtKLS8eqFbxUg0ZzLXqY0caEy9l7hruX8IpiDnjsLavoBgqCCR71TqWO8MaXYheJ3RQ==}
     engines: {node: '>=10'}
+
+  stock-sdk@2.5.0:
+    resolution: {integrity: sha512-AxQFwc4INfzuSgn8WFjHzlagom3OBOXFHGwJVHtuIC+m2vClR4xgLezeG5/QjWioM6YJdJMWQD0p0JToB4oEMQ==}
+    engines: {node: '>=18.0.0'}
+    hasBin: true
 
   string-length@4.0.2:
     resolution: {integrity: sha512-+l6rNN5fYHNhZZy41RXsYptCjA2Igmq4EG7kZAYFQI1E1VTXarr6ZPXBg6eq7Y6eK4FEhY6AJlyuFIb/v/S0VQ==}
@@ -3202,6 +3210,8 @@ snapshots:
   stack-utils@2.0.6:
     dependencies:
       escape-string-regexp: 2.0.0
+
+  stock-sdk@2.5.0: {}
 
   string-length@4.0.2:
     dependencies:
